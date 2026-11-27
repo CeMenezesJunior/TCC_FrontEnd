@@ -31,7 +31,7 @@ export default function ListaCarregamento() {
                 return (
                   <div
                     key={item.pedido}
-                    className={`border-4 ${item.carregamento == 100 ? "border-green-700" : "border-yellow-500"}  bg-white text-black h-30 p-3`}
+                    className={`border-4 ${item.carregamento == 100 ? "border-green-700 cursor-pointer" : "border-yellow-500"}  bg-white text-black h-30 p-3`}
                   >
                     <div className="flex flex-row justify-between items-center">
                       <div className="flex flex-col gap-4">

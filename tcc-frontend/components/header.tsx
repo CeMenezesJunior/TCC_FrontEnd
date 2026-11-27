@@ -16,7 +16,7 @@ export default function Header({setIsOpen}: HeaderProps) {
                     TCC Carlos
                 </Link>
                 <nav className="flex items-center gap-6">
-                    <button onClick={() => setIsOpen(prev => !prev)}>
+                    <button className="cursor-pointer" onClick={() => setIsOpen(prev => !prev)}>
                         <CirclePlus className="hover:text-green-500 h-6 w-6"/>
                     </button>
                 </nav>
