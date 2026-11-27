@@ -2,6 +2,7 @@
 
 import { useState, FormEvent } from "react";
 import Buttons from "./buttons";
+import { createDadosCarregamento } from "@/actions/dadosCarregamentoActions";
 
 
 interface FormDadosProps {
@@ -26,6 +27,12 @@ export default function FormDados({isOpen,setIsOpen}:FormDadosProps){
         }
 
         console.log(data);
+
+        setIsOpen(false)
+
+        createDadosCarregamento();
+
+
     }
 
     if(!isOpen) return null;
