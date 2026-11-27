@@ -12,7 +12,8 @@ export function createDadosCarregamento(): DadosCarregamento {
         rota: crypto.randomUUID.toString(),
         carregamento: Math.random() < 0.5 ? 50 : 100
     };
-    dadosCarregamentoList.push(dadoCarregamento)
+    dadosCarregamentoList.push(dadoCarregamento);
+    dadosCarregamentoList.sort((a, b) => a.pedido - b.pedido);
     return dadoCarregamento;
 }
 
